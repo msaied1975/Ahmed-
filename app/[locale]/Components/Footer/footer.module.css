@@ -1,0 +1,27 @@
+.h3Border {
+  position: relative;
+  width: fit-content;
+}
+.h3Border::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 50%;
+  height: 1px;
+  background-color: #d11c2b;
+}
+.ltrBorder::after {
+  left: 0;
+  width: 50%;
+}
+.rtlBorder::after {
+  right: 0;
+  width: 50%;
+}
+
+.footerBg {
+  z-index: -2;
+}
+.footerOverlay {
+  z-index: -1;
+}

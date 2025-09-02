@@ -1,0 +1,184 @@
+{
+  "locale": "en",
+  "Preheader": "Stay Connected",
+  "preheaderWebname": "Asos Al-Qimah Contracting Company",
+  "copy": "© All rights reserved to Asos Al-Qimah Company 2024.",
+  "Navbar": {
+    "home": "Home",
+    "projects": "Our Projects",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "services": "Our Services",
+    "customer": "Our Customer",
+    "support": "Our Partners",
+    "brands": "Our Brands",
+    "locale": "AR",
+    "profile": "Our profile",
+    "products": "Products"
+  },
+  "ProductsPage": {
+    "category": {
+      "all": "All",
+      "raw": "Raw Meat",
+      "readytoeat": "Ready To Eat"
+    }
+  },
+  "Products": { "title": "Our Products" },
+  "Link": { "KnowMore": "Know More", "products": "Show All Products" },
+  "Home": {
+    "break": {
+      "title": "You Request, We Create",
+      "desc": "We transform your idea into a fully customized product that suits your needs. Whether you need a new recipe for your restaurant's menu or a unique product that reflects your vision, we are committed to meeting your requests with the highest quality standards. Share your idea with us, and let us create an exceptional product that exceeds your expectations."
+    },
+
+    "productstitle": "Products",
+    "productsdesc": "Provide a variety of high-quality fresh meats, such as burgers, sausages, luncheon meats, and pre-seasoned meats ready to cook with the most delicious flavors.",
+    "servicestitle": "Our Services",
+    "servicesdesc": "We offer a wide range of services tailored to your needs.",
+    "aboutustitle": "About Us",
+    "aboutusdesc": "We are dedicated to providing excellent service and building long-term relationships.",
+    "aboususbutton": "Learn More",
+    "aboutusbutton_en": "Subscribe",
+    "chooseuslist": [
+      "We have a team of highly experienced engineers in executing various projects.",
+      "We provide tailored solutions that meet our clients' needs and ensure effective and sustainable results.",
+      "Our customer support team is always available to meet your needs and quickly resolve your issues.",
+      "We offer affordable prices that fit your budget and help you achieve your project goals.",
+      "Record of success in executing projects and ensuring client satisfaction at all times."
+    ],
+    "chooseustitle": "Why Choose Us?",
+    "contactustitle": "Contact Us",
+    "contactusdesc": "Feel free to get in touch with us via phone or email.",
+    "contactusadress": "Address",
+    "contactustelephone": "Phone",
+    "contactusemail": "Email",
+    "contactussocials": "Social Links",
+    "formNamePlaceholder": "Your Name",
+    "formNameRequired": "Name is required.",
+    "formEmailPlaceholder": "Your Email",
+    "formEmailRequired": "Email is required.",
+    "formEmailInvalid": "Please enter a valid email.",
+    "formMessagePlaceholder": "Your Message",
+    "formMessageRequired": "Message is required.",
+    "formSubmitButton": "Send Message",
+    "ourprojectstitle": "Our Projects",
+    "formSuccessMessage": "Your message was sent successfully!",
+    "formErrorMessage": "There was an error submitting the form, please try again.",
+    "ourprojectsdesc": "We provide comprehensive contracting services that include design, execution, and engineering supervision, with a focus on quality and innovation in every project."
+  },
+  "Hero": {
+    "da3em": "Da3em",
+    "desc": "Launch towards digital success with Daem, your gateway to the integrated digital world.",
+    "start": "Start Now",
+    "services": "Our Services"
+  },
+  "Advantages": {
+    "da3em": "Da3em",
+    "title": "Advantages of Collaborating With",
+    "desc": "The Design of Your Project Will Be Different And Will Be The Reason Why You Will Be At The Top of Your Field.",
+    "cardTitle": "Creativity"
+  },
+
+  "HomeServices": {
+    "title": "Our Services"
+  },
+  "Testimonials": {
+    "title": "Our Clients' Testimonials",
+    "desc": "We take pride in the trust of our clients, who share their exceptional experiences with our high-quality products and services."
+  },
+
+  "ContactPage": {
+    "pageTitle": "Contact Us",
+    "pageDesc": "Your gateway to the world of digital marketing, mobile design, and computer programming",
+    "mapTitle": "Company Details",
+    "formTitle": "Contact Us",
+    "details": {
+      "address": "Address",
+      "phone": "Mobile Number",
+      "email": "Email",
+      "socials": "Social Links"
+    },
+    "contactForm": {
+      "name": "Full Name",
+      "email": "Email",
+      "phoneNum": "Mobile Number",
+      "servicesType": "Service Type",
+      "msg": "Message",
+      "namePlaceholder": "Enter your name",
+      "emailPlaceholder": "Enter your email",
+      "phoneNumPlaceholder": "Enter your mobile number",
+      "servicesTypePlaceholder": "Select the type of service",
+      "msgPlaceholder": "Enter your message",
+      "btn": "Send now",
+      "errors": {
+        "nameRequired": "This field is required",
+        "nameMinLength": "Name must be at least 3 characters",
+        "nameMaxLength": "Name must be less than 32 characters",
+        "emailRequired": "This field is required",
+        "emailPattern": "Please enter a valid email address",
+        "phoneRequired": "This field is required",
+        "phonePattern": "Phone number must be numeric",
+        "phoneMinLength": "Phone number must be at least 10 characters",
+        "phoneMaxLength": "Phone number must be less than 15 characters",
+        "messageMaxLength": "Message cannot exceed 255 characters"
+      }
+    },
+    "successMessage": "Your message has been successfully sent!",
+    "errorMessage": "Failed to send your message. Please try again."
+  },
+  "AboutUs": {
+    "pageTitle": "About Us",
+    "pageDesc": "Your gateway to the world of digital marketing, mobile design, and computer programming",
+    "team": "Our team",
+    "mission": "Our Message",
+    "vision": "Our Vision"
+  },
+
+  "Footer": {
+    "da3em": "da3em",
+    "rights": "All rights reserved. Designed and developed by ",
+    "links": {
+      "products": "Products",
+      "home": "Home",
+      "about": "About Us",
+      "projects": "Our Projects",
+      "contact": "Contact Us",
+      "title": "Important Links"
+    },
+    "contacts": {
+      "title": "Contact Us",
+      "location": "Saudi Arabia - Riyadh - Khurais Road",
+      "phone": "0096600000000",
+      "email": "example@gmail.com"
+    },
+    "aboutUs": { "title": "About Us" }
+  },
+
+  "ProjectsPage": {
+    "title": "Projects",
+    "desc": "At Asos, we take pride in showcasing a selection of our outstanding projects that have been successfully executed. These projects reflect our commitment to quality and innovation in design and execution, with each representing a unique experience that embodies our vision of fulfilling our clients' aspirations. Explore our diverse projects that highlight our expertise in providing comprehensive construction solutions",
+    "showMoreBtn": "Show More",
+    "done": "Finished Projects",
+    "inprocces": "In Procces Projects",
+    "contact": {
+      "title": "Contact Us",
+      "desc": "For any inquiries or more information, feel free to reach out to us. Our team is ready to assist you and answer all your questions"
+    }
+  },
+
+  "ProjectDetailsPage": {
+    "projectTime": "Duration of Execution",
+    "projectType": "Project Type",
+    "status": "Project Status",
+    "location": "Location",
+    "target": "Project Stages",
+    "solution": "Facilities And Services",
+    "result": "Certificates And Licenses",
+    "contact": "Start your journey to success! Contact us to help you achieve your goals"
+  },
+  "contactUsPopup": {
+    "one": "Hey There",
+    "two": "How can we help you ?",
+    "contact": "Contact Us"
+  }
+}

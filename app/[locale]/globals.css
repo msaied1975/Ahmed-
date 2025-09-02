@@ -1,0 +1,255 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+  --cairo_font: "Cairo", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  font-family: "Cairo", sans-serif !important;
+  background: #f0f0f0;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.animate-spin {
+  animation: spin 15s linear infinite !important;
+}
+
+.custom_container {
+  width: 87%;
+  margin: 0 auto;
+}
+
+.hero_swiper {
+  width: 100%;
+  z-index: 0 !important;
+}
+
+.hero_swiper .swiper-pagination-bullet {
+  background-color: #dbd9e7;
+  opacity: 1;
+  width: 16px;
+  height: 16px;
+  margin: 0 8px !important;
+}
+.hero_swiper .swiper-pagination-bullet-active {
+  background-color: #d11c2b;
+  width: 48px;
+  border-radius: 16px;
+}
+.hero_swiper .swiper-pagination-bullets {
+  bottom: 24px !important;
+}
+
+@media (min-width: 768px) {
+  .hero_swiper {
+    height: 100vh;
+  }
+}
+@media screen and (max-width: 768px) {
+  .custom_container {
+    width: 93%;
+    margin: 0 auto;
+  }
+  .hero_swiper {
+    width: 100%;
+    height: 100vh !important;
+    z-index: 0 !important;
+  }
+  .hero_swiper .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    margin: 0 5px !important;
+  }
+  .hero_swiper .swiper-pagination-bullet-active {
+    width: 32px;
+    border-radius: 16px;
+  }
+  .hero_swiper .swiper-pagination-bullets {
+    bottom: 12px !important;
+  }
+}
+
+.project_gallery.swiper {
+  width: 100%;
+  height: 100%;
+  position: static !important;
+}
+.techSwiper.swiper {
+  width: 95%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+/* .swiper-button-next,
+.swiper-button-prev {
+  color: #dcc428 !important;
+}
+
+@media screen and (max-width: 768px) {
+  .commentsSwiper .swiper-button-prev:after,
+  .commentsSwiper .swiper-button-next:after,
+  .advantagesSwiper .swiper-button-prev:after,
+  .advantagesSwiper .swiper-button-next:after {
+    font-size: 24px !important;
+  }
+  .techSwiper .swiper-button-prev:after,
+  .techSwiper .swiper-button-next:after {
+    font-size: 24px !important;
+  }
+}
+
+.OurT .swiper-button-next,
+.OurT .swiper-button-prev {
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 50%;
+  font-weight: bold !important;
+}
+.OurT .swiper-button-prev:after,
+.OurT .swiper-button-next:after {
+  font-size: 15px !important;
+}
+
+.OurT .swiper-rtl .swiper-button-prev {
+  right: var(--swiper-navigation-sides-offset, -4px) !important ;
+  left: auto;
+}
+.OurT .swiper-button-next {
+  left: var(--swiper-navigation-sides-offset, -4px) !important;
+  right: auto;
+}*/
+
+.project_gallery .swiper-button-next,
+.project_gallery .swiper-button-prev {
+  background-color: #d11c2b;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 50%;
+  font-weight: bold !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.project_gallery .swiper-button-next {
+  right: -15px !important;
+  left: auto !important;
+}
+
+.project_gallery .swiper-button-prev {
+  left: -15px !important;
+  right: auto !important;
+}
+
+.project_gallery.swiper-rtl .swiper-button-next {
+  left: -15px !important ;
+  right: auto !important;
+}
+
+.project_gallery.swiper-rtl .swiper-button-prev {
+  right: -15px !important ;
+  left: auto !important;
+}
+/* .advantagesSwiper .swiper-button-next {
+  right: -7px !important;
+  left: auto !important;
+}
+
+.advantagesSwiper .swiper-button-prev {
+  left: -7px !important;
+  right: auto !important;
+}
+
+.advantagesSwiper.swiper-rtl .swiper-button-next {
+  left: -7px !important ;
+  right: auto !important;
+}
+
+.advantagesSwiper.swiper-rtl .swiper-button-prev {
+  right: -7px !important ;
+  left: auto !important;
+} */
+.project_gallery .swiper-button-prev:after,
+.project_gallery .swiper-button-next:after {
+  font-size: 18px !important;
+  color: #000;
+}
+
+.text-ellipsis-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow-y: hidden;
+}
+.text-ellipsis-4 {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow-y: hidden;
+}
+.text-ellipsis-5 {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow-y: hidden;
+}
+.text-ellipsis-7 {
+  display: -webkit-box;
+  -webkit-line-clamp: 7;
+  -webkit-box-orient: vertical;
+  overflow-y: hidden;
+}
+
+.TestimonialsSwiper {
+  z-index: 10 !important;
+}
+.TestimonialsSwiper .swiper-pagination-bullet {
+  background-color: #424243;
+  opacity: 1;
+  width: 15px;
+  height: 15px;
+  margin: 0 4px !important;
+}
+.TestimonialsSwiper .swiper-pagination-bullet-active {
+  background-color: #d11c2b;
+  width: 50px;
+  border-radius: 15px;
+}
+.TestimonialsSwiper .swiper-pagination-bullets {
+  bottom: 24px !important;
+}
+
+.contact_button {
+  z-index: 1000 !important;
+}

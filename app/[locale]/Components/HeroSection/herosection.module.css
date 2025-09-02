@@ -1,0 +1,18 @@
+.slider_image::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: #00000001;
+}
+
+@media screen and (max-width: 370px) {
+  .hero_desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow-y: hidden;
+  }
+}

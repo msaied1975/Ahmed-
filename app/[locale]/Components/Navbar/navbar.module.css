@@ -1,0 +1,58 @@
+.nav_link {
+  position: relative;
+  position: relative;
+  color: #fff;
+  font-size: 18px;
+  font-family: Cairo;
+  font-weight: 500;
+  padding-bottom: 8px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.nav_link.active {
+  color: #d11c2b;
+}
+.nav_link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background-color: #d11c2b;
+  overflow-x: hidden;
+  transform: translateX(101%);
+  transition: 0.4s ease-in-out;
+}
+.nav_link_scrolled::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background-color: #d11c2b;
+  overflow-x: hidden;
+  transform: translateX(101%);
+  transition: 0.4s ease-in-out;
+}
+
+.nav_link:hover::after {
+  transform: translateX(0%);
+}
+
+.nav_link.active::after {
+  transform: translateX(0%);
+}
+.nav_link_scrolled:hover::after {
+  transform: translateX(0%);
+}
+
+.nav_link_scrolled.active::after {
+  transform: translateX(0%);
+}
+.MuiBox-root {
+  padding: 28px 0;
+}
